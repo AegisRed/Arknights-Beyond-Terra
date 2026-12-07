@@ -1,0 +1,40 @@
+name: ABT source checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  static-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out SHA-256 repository
+        shell: bash
+        run: |
+          git init --object-format=sha256
+          git fetch --no-tags --depth=1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: python -m pip install --require-hashes -r requirements-ci.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python tools/check_source.py
+
+  fixture-build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out SHA-256 repository
+        shell: bash
+        run: |
+          git init --object-format=sha256
+          git fetch --no-tags --depth=1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: python -m pip install --require-hashes -r requirements-ci.txt
+      - run: python -m unittest discover -s tests -p test_standalone.py -k fixture -v
