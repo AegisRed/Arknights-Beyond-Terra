@@ -1,0 +1,20 @@
+abt_resonance_corps = {
+	damage = 1.05
+	health = 0.9
+	morale = 1
+	morale_damage = 1.5
+	collateral_damage = 0.7
+	war_exhaustion = 1
+	time = 105
+	icon = GFX_army_type_assault
+	prerequisites = { abt_tech_field_resonance }
+	potential_country = {
+		is_regular_empire = yes
+		is_individual_machine = no
+	}
+	resources = {
+		category = armies
+		cost = { minerals = 125 originiums = 2 }
+		upkeep = { energy = 1.2 }
+	}
+}

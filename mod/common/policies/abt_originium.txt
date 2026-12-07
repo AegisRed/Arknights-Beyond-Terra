@@ -1,0 +1,32 @@
+abt_originium_policy = {
+	category = economy
+	potential = {
+		is_regular_empire = yes
+		is_individual_machine = no
+		has_originium_traits = no
+		has_technology = abt_tech_originium_processing
+		has_country_flag = abt_originium_characterized
+	}
+	option = {
+		name = abt_originium_regulated
+		policy_flags = { abt_originium_regulated }
+		ai_weight = { weight = 100 }
+	}
+	option = {
+		name = abt_originium_industrial
+		policy_flags = { abt_originium_industrial }
+		ai_weight = { weight = 25 }
+	}
+	option = {
+		name = abt_originium_scientific
+		policy_flags = { abt_originium_scientific }
+		modifier = { country_physics_research_produces_mult = 0.03 }
+		ai_weight = { weight = 15 }
+	}
+	option = {
+		name = abt_originium_moratorium
+		policy_flags = { abt_originium_moratorium }
+		modifier = { planet_stability_add = 1 }
+		ai_weight = { weight = 1 }
+	}
+}

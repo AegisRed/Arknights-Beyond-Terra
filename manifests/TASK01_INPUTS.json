@@ -1,0 +1,80 @@
+{
+  "hash_scope": {
+    "vanilla_roots": [
+      "common",
+      "dlc",
+      "dlc_metadata",
+      "events",
+      "flags",
+      "fonts",
+      "gfx",
+      "interface",
+      "localisation",
+      "localisation_synced",
+      "map",
+      "music",
+      "prescripted_countries",
+      "sound"
+    ],
+    "mods": "all non-hidden files",
+    "algorithm": "SHA-256 of records '<file sha256>  <relative POSIX path>\\n' sorted by relative path"
+  },
+  "game": {
+    "app_id": "281990",
+    "steam_build": "26940520",
+    "version": "v4.6.1",
+    "exe_sha256": "9b78ebc26d2a11e08a9d19bd158cae23e3b01797eb96505c775311f375948c8f",
+    "content_hash": {
+      "sha256_tree": "753608def8b1e77a7a83f1be108c91e184a8c50c163b09884738a632b3c617a0",
+      "files": 43865,
+      "bytes": 31212731309
+    }
+  },
+  "mods": {
+    "near_future": {
+      "workshop_id": "2047260446",
+      "descriptor": {
+        "version": "2026.11.25",
+        "sha256": "f8d9fc17415759490db237fd577caca2b128f35a771f88b45036f45215e05051"
+      },
+      "steam_item": {
+        "manifest": "5017467385155416559"
+      },
+      "content_hash": {
+        "sha256_tree": "56b610cd45772d2cc458a1714b9c9c28ea9d44cad9e8e0dd04148439b5187b5a",
+        "files": 1558,
+        "bytes": 906928756
+      }
+    },
+    "crusade": {
+      "workshop_id": "2644888097",
+      "descriptor": {
+        "version": "3.8.4",
+        "sha256": "68e9caea5d6d9bb395521de3e204e21b995996aeb4dea4be17ae6c257559638f"
+      },
+      "steam_item": {
+        "manifest": "8954406661748399506"
+      },
+      "content_hash": {
+        "sha256_tree": "7869dc7e05ef5d9f0f11cfcdc6916a180c98d2d5ce8f9a8dfdb7abab59515949",
+        "files": 1559,
+        "bytes": 496307030
+      }
+    },
+    "russian": {
+      "workshop_id": "3503865590",
+      "descriptor": {
+        "version": "0.3",
+        "sha256": "3f824f50252fbc6461565185301f339b91a0c2ff5e71f0af70dd3ebd994c9991"
+      },
+      "steam_item": {
+        "manifest": "5314558110169384465"
+      },
+      "content_hash": {
+        "sha256_tree": "f7954b2161e26d18550b5a0e758cfa41e547c0aa12457609d6f0c4cbb52b57e4",
+        "files": 27,
+        "bytes": 1298338
+      }
+    }
+  }
+}

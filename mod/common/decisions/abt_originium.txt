@@ -1,0 +1,33 @@
+abt_decision_exposure_response = {
+	owned_planets_only = yes
+	icon = decision_politics
+	enactment_time = 90
+	resources = {
+		category = decisions
+		cost = { energy = 150 minerals = 100 }
+	}
+	potential = {
+		OR = {
+			has_modifier = abt_originium_exposure
+			has_modifier = abt_originium_exposure_severe
+		}
+		owner = { has_technology = abt_tech_originium_containment }
+	}
+	allow = { NOT = { has_modifier = abt_originium_quarantine } }
+	effect = {
+		add_modifier = { modifier = abt_originium_quarantine days = 1800 }
+		set_variable = { which = abt_exposure_level value = 0 }
+		abt_refresh_exposure = yes
+	}
+	ai_weight = {
+		weight = 0
+		modifier = {
+			add = 25
+			has_modifier = abt_originium_exposure_severe
+			owner = {
+				has_resource = { type = energy amount >= 400 }
+				has_resource = { type = minerals amount >= 300 }
+			}
+		}
+	}
+}

@@ -1,0 +1,11 @@
+on_survey_planet = {
+	events = { abt_originium.1 }
+}
+
+on_tech_increased = {
+	events = { abt_originium.4 }
+}
+
+on_yearly_pulse_country = {
+	events = { abt_originium.6 }
+}

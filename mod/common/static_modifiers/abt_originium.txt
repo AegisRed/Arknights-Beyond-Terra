@@ -1,0 +1,13 @@
+abt_originium_exposure = {
+	planet_stability_add = -2
+	planet_jobs_produces_mult = -0.02
+}
+
+abt_originium_exposure_severe = {
+	planet_stability_add = -5
+	planet_jobs_produces_mult = -0.06
+}
+
+abt_originium_quarantine = {
+	planet_jobs_trade_produces_mult = -0.05
+}

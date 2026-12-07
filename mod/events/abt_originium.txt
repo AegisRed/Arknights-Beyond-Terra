@@ -1,0 +1,168 @@
+namespace = abt_originium
+
+# Survey hook: THIS is the ship; FROM is the surveyed body.
+ship_event = {
+	id = abt_originium.1
+	is_triggered_only = yes
+	hide_window = yes
+	trigger = {
+		years_passed >= 1
+		from = {
+			OR = {
+				is_asteroid = yes
+				is_planet_class = pc_barren
+				is_planet_class = pc_barren_cold
+			}
+		}
+		owner = { abt_can_discover_originium = yes }
+	}
+	immediate = {
+		owner = { country_event = { id = abt_originium.2 } }
+	}
+}
+
+country_event = {
+	id = abt_originium.2
+	is_triggered_only = yes
+	title = abt_originium.2.name
+	desc = abt_originium.2.desc
+	picture = GFX_evt_asteroid_field
+	trigger = { abt_can_discover_originium = yes }
+	immediate = { set_country_flag = abt_originium_discovered }
+
+	option = {
+		name = abt_originium.2.study
+		ai_chance = { factor = 4 }
+		set_country_flag = abt_originium_pending
+		if = {
+			limit = { is_ai = yes }
+			country_event = { id = abt_originium.3 days = 540 }
+		}
+		else = {
+			capital_scope = {
+				enable_special_project = {
+					name = abt_originium_assay
+					location = this
+					owner = root
+				}
+			}
+		}
+	}
+	option = {
+		name = abt_originium.2.decline
+		ai_chance = { factor = 1 }
+		set_country_flag = abt_originium_declined
+	}
+}
+
+country_event = {
+	id = abt_originium.3
+	is_triggered_only = yes
+	hide_window = yes
+	trigger = { has_country_flag = abt_originium_pending }
+	immediate = {
+		remove_country_flag = abt_originium_pending
+		set_country_flag = abt_originium_characterized
+		if = {
+			limit = { is_ai = yes }
+			add_research_option = abt_tech_originium_theory
+		}
+		else = { country_event = { id = abt_originium.8 } }
+	}
+}
+
+# Near Future uses this zero-weight technology to make originiums visible.
+# The certification comes after paid engineering research, without a free deposit.
+country_event = {
+	id = abt_originium.4
+	is_triggered_only = yes
+	hide_window = yes
+	trigger = {
+		last_increased_tech = abt_tech_originium_processing
+		has_country_flag = abt_originium_characterized
+		NOT = { has_country_flag = abt_originium_industrialized }
+	}
+	immediate = {
+		set_country_flag = abt_originium_industrialized
+		if = {
+			limit = { NOT = { has_technology = tech_originiums_mining } }
+			give_technology = { tech = tech_originiums_mining message = no }
+		}
+		country_event = { id = abt_originium.5 }
+	}
+}
+
+country_event = {
+	id = abt_originium.5
+	is_triggered_only = yes
+	title = abt_originium.5.name
+	desc = abt_originium.5.desc
+	picture = GFX_evt_analyzing_artifacts
+	option = {
+		name = abt_originium_regulated
+		ai_chance = { factor = 6 }
+		set_policy = { policy = abt_originium_policy option = abt_originium_regulated cooldown = no }
+	}
+	option = {
+		name = abt_originium_industrial
+		ai_chance = { factor = 2 }
+		set_policy = { policy = abt_originium_policy option = abt_originium_industrial cooldown = no }
+	}
+	option = {
+		name = abt_originium_scientific
+		ai_chance = { factor = 1 }
+		set_policy = { policy = abt_originium_policy option = abt_originium_scientific cooldown = no }
+	}
+	option = {
+		name = abt_originium_moratorium
+		ai_chance = { factor = 0 }
+		set_policy = { policy = abt_originium_policy option = abt_originium_moratorium cooldown = no }
+	}
+}
+
+# Country pulse keeps exposures local to producing or formerly exposed colonies.
+country_event = {
+	id = abt_originium.6
+	is_triggered_only = yes
+	hide_window = yes
+	trigger = { is_country_type = default }
+	immediate = {
+		every_owned_planet = {
+			limit = {
+				OR = {
+					has_active_building = abt_originium_works
+					is_variable_set = abt_exposure_level
+					has_modifier = abt_originium_exposure
+				}
+			}
+			abt_update_exposure = yes
+		}
+	}
+}
+
+country_event = {
+	id = abt_originium.7
+	is_triggered_only = yes
+	title = abt_originium.7.name
+	desc = abt_originium.7.desc
+	picture = GFX_evt_analyzing_artifacts
+	trigger = { is_ai = no }
+	option = { name = abt_originium.7.acknowledge }
+}
+
+country_event = {
+	id = abt_originium.8
+	is_triggered_only = yes
+	title = abt_originium.8.name
+	desc = abt_originium.8.desc
+	picture = GFX_evt_analyzing_artifacts
+	option = {
+		name = abt_originium.8.research
+		add_research_option = abt_tech_originium_theory
+	}
+	option = {
+		name = abt_originium.8.archive
+		remove_country_flag = abt_originium_characterized
+		set_country_flag = abt_originium_declined
+	}
+}

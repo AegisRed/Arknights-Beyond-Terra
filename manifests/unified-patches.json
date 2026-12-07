@@ -1,0 +1,236 @@
+[
+  {
+    "path": "common/strategic_resources/ark_strategic_resources.txt",
+    "sha256": "bc900b345d455a449ef3fb5a1d639888560563b7779a5dbb162030892a5596e3",
+    "reason": "Удалена вторая эквивалентная запись arkseaborn_cells.",
+    "splices": [
+      {
+        "offset": 827,
+        "length": 160,
+        "sha256": "33adb923a1c4495b1e181cdb721517e08995208313d7dc6d922d1e4d55ba668a",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "path": "events/ARK_game_start.txt",
+    "sha256": "28fe8085dcc286704b4325fa6a1c1f7c50651adefc9885270b7e0a2a2627102e",
+    "reason": "Эффект add_zone в 4.6.1 принимает номер слота.",
+    "splices": [
+      {
+        "offset": 3231,
+        "length": 11,
+        "sha256": "6a9ba428544440ccf4ef4618395ca0387f79006e4c385c7819f91b43e39923e1",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "path": "common/ship_behaviors/ark_special_ship_behaviours.txt",
+    "sha256": "c1f37361e7a055279e5667811deb2622779f8cd5c013381ef85d8cf23d8a8b77",
+    "reason": "Движок 4.6.1 отклоняет ignore_combat_movement. Оба режима движения уже равны none.",
+    "splices": [
+      {
+        "offset": 729,
+        "length": 28,
+        "sha256": "0e6d25c470de44abb0a2c44c49bf834db56a950c79fa96b5d6131bd2cb753807",
+        "text": "# movement is defined by the patterns above"
+      }
+    ]
+  },
+  {
+    "path": "common/species_classes/ark_ocean_class.txt",
+    "sha256": "3dabdb258228aaf2eb237d69b645bbcd3a4ab1082e5e8379e5d86126a37e2072",
+    "reason": "Портрет уже задан в arknights_ocean_portrait_set. Повторный устаревший блок species_class отклонялся.",
+    "splices": [
+      {
+        "offset": 290,
+        "length": 50,
+        "sha256": "75fad842e4b6762b0db7061c644e8b873c339302e8091efac35a2b3e197e777b",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "path": "gfx/portraits/portraits/01_arknights_potraits.txt",
+    "sha256": "f00a2dabb6c9726d49dbe3aa2e45af5d90b7dac50442196034d0c79ef5d24cc3",
+    "reason": "Удалены две дублирующие записи слоёв того же портрета. ID и текстуры сохранены.",
+    "splices": [
+      {
+        "offset": 6107,
+        "length": 89,
+        "sha256": "807f269103b8e79328711dd7303a4bdcdedb7da1bce3b43ba18a0b8a617c5d3f",
+        "text": ""
+      },
+      {
+        "offset": 27099,
+        "length": 82,
+        "sha256": "c4fac0040cf4351e924f130b614921cdbb0220e10317fbc4e41dc00e6463eb81",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "path": "common/pop_jobs/ark_gestalt_jobs.txt",
+    "sha256": "9293a7200fc06c90e47108d316f8beaeba128a0c8424c4b4fd8eb9831ac7ac8a",
+    "reason": "Удалена ссылка на отсутствующий job_weights_modifier с чужой профессией translucer_drone. Основные веса дронов оставлены.",
+    "splices": [
+      {
+        "offset": 2054,
+        "length": 82,
+        "sha256": "01aaeafe578c0b7a758be3d5465c291bf924dd477f307688bca529b552edbad8",
+        "text": ""
+      },
+      {
+        "offset": 3360,
+        "length": 82,
+        "sha256": "01aaeafe578c0b7a758be3d5465c291bf924dd477f307688bca529b552edbad8",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "path": "events/ARK_seaborn_evolution_events.txt",
+    "sha256": "cccb4ecc86d77b7584a3dbb536e1b941879e96eb7d91ef3a548eefc8f73fe97c",
+    "reason": "У обоих существующих окон Морерождённых есть резервный заголовок, описание и локализованная кнопка закрытия.",
+    "splices": [
+      {
+        "offset": 947,
+        "length": 27,
+        "sha256": "cd0d85a95f9f1ad49cd2296be5b1834d23939e352e33dbcc0a8b3cae16681bbe",
+        "text": "title = abt_seaborn_settings_title\r\n\tdesc = abt_seaborn_settings_desc\r\n\toption = {\r\n\t\tname = CLOSE"
+      },
+      {
+        "offset": 6624,
+        "length": 27,
+        "sha256": "cd0d85a95f9f1ad49cd2296be5b1834d23939e352e33dbcc0a8b3cae16681bbe",
+        "text": "title = abt_seaborn_main_title\r\n\tdesc = abt_seaborn_main_desc\r\n\toption = {\r\n\t\tname = CLOSE"
+      }
+    ]
+  },
+  {
+    "path": "interface/arkocean_settings.gui",
+    "sha256": "b04a37850d2c59dcd08a143cda9b9e7ec8d8a1218991a801ef72988d918babd2",
+    "reason": "Убрана дублирующая скрытая иконка empire_flag. Оставлена кнопка заголовка; нераспознаваемые text_color_code удалены.",
+    "splices": [
+      {
+        "offset": 9404,
+        "length": 119,
+        "sha256": "363bda1e14a1a0ce751e5d3c824f17ff492f662366a728d4d29d70c80de3f423",
+        "text": ""
+      },
+      {
+        "offset": 10741,
+        "length": 27,
+        "sha256": "6f7444a6dea531b12f7c9a7b30923e1e17d9de0e19a16255d453770d8e9b1c66",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "path": "interface/arkocean_main.gui",
+    "sha256": "3ddb82d649c0a7deb539081d3cb838130c0b12ddf5087e781c81f94b827d3662",
+    "reason": "Убрана дублирующая скрытая иконка empire_flag. Оставлена кнопка заголовка; нераспознаваемые text_color_code удалены.",
+    "splices": [
+      {
+        "offset": 4202,
+        "length": 26,
+        "sha256": "28e24466285558d502f579dfd053258dcbd945ade030479ee960779702ed985d",
+        "text": ""
+      },
+      {
+        "offset": 4922,
+        "length": 26,
+        "sha256": "28e24466285558d502f579dfd053258dcbd945ade030479ee960779702ed985d",
+        "text": ""
+      },
+      {
+        "offset": 145441,
+        "length": 119,
+        "sha256": "363bda1e14a1a0ce751e5d3c824f17ff492f662366a728d4d29d70c80de3f423",
+        "text": ""
+      },
+      {
+        "offset": 146778,
+        "length": 27,
+        "sha256": "6f7444a6dea531b12f7c9a7b30923e1e17d9de0e19a16255d453770d8e9b1c66",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "path": "localisation/english/ARK_mapdis_about_l_english_A.yml",
+    "sha256": "36b9e3aeffb8fc49a617f32800a5556bf20d13c69e319bea4f018a7f0106793b",
+    "reason": "Исправлен языковой суффикс. Исходные строки остаются без изменений.",
+    "rename": "localisation/english/ARK_mapdis_about_l_english.yml"
+  },
+  {
+    "path": "localisation/simp_chinese/ARK_mapdis_about_l_simp_chinese_A.yml",
+    "sha256": "2d090d191aca55b1a11dc8e96d77b597f94ceb71f692ec917e724c24aeca9058",
+    "reason": "Исправлен языковой суффикс. Исходные строки остаются без изменений.",
+    "rename": "localisation/simp_chinese/ARK_mapdis_about_l_simp_chinese.yml"
+  },
+  {
+    "path": "gfx/models/portraits/arknights_ocean/ark_ocean_portrait_yellow.dds",
+    "sha256": "fae61aeedbe65926c70d2ee6e63e42256a1db249dbb78ffb1acb14bd17a38174",
+    "reason": "Восстановлена ссылка базового материала существующим вариантом текстуры. Цветовые варианты остаются.",
+    "copy": "gfx/models/portraits/arknights_ocean/ark_ocean_portrait.dds"
+  },
+  {
+    "path": "gfx/interface/icons/jobs/job_d32steels_smelting_expert.dds",
+    "sha256": "116824cdd75377350928c8501287729ff9440f3d7b44132ead2c8f5143f433a6",
+    "reason": "Иконка варианта работы дрона использует существующую иконку соответствующей профессии.",
+    "copy": "gfx/interface/icons/jobs/job_d32steels_smelting_drone.dds"
+  },
+  {
+    "path": "gfx/interface/icons/jobs/job_nanosheets_manufacturer.dds",
+    "sha256": "4748e1196d862a75925c1d42c2a1a8ae6305fa9e250429abade6d1912129f682",
+    "reason": "Иконка варианта работы дрона использует существующую иконку соответствующей профессии.",
+    "copy": "gfx/interface/icons/jobs/job_nanosheets_manufacture_drone.dds"
+  },
+  {
+    "path": "gfx/interface/icons/modifiers/mod_job_d32steels_smelting_expert_add.dds",
+    "sha256": "28fcd9d038035ec5f955a910642134d4b47edf9e7802b41721ce39049c5bae44",
+    "reason": "Иконка варианта работы дрона использует существующую иконку соответствующей профессии.",
+    "copy": "gfx/interface/icons/modifiers/mod_job_d32steels_smelting_drone_add.dds"
+  },
+  {
+    "path": "gfx/interface/icons/modifiers/mod_job_nanosheets_manufacturer_add.dds",
+    "sha256": "bfc78d0fcdb9c12c708703ea4ef660b3dd53f4dbbe6188e25d868523f850c355",
+    "reason": "Иконка варианта работы дрона использует существующую иконку соответствующей профессии.",
+    "copy": "gfx/interface/icons/modifiers/mod_job_nanosheets_manufacture_drone_add.dds"
+  },
+  {
+    "path": "common/economic_categories/ark_common_categories_L.txt",
+    "sha256": "983c346b9703426a04a4ff4fb4ddf3029d0a7b2f5900ec33e1f897404c3426e8",
+    "reason": "Используется штатная экономика Stellaris 4.6.1. Блок ships помечен исходником как заимствованный из WSG и содержит внешние rlc_* и NSC. Базовый planet_enforcers уже генерирует те же модификаторы выпуска и содержания, включая planet_enforcers_unity_produces_add. Три уникальные экономические категории Near Future сохранены.",
+    "truncate_at": 766,
+    "splices": [
+      {
+        "offset": 0,
+        "length": 288,
+        "sha256": "9afa8be0f86f3f18fbf643c4fe0446abe2fa788baefd090b2f416dc43cf8c029",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "path": "interface/ARK_bombardment.gfx",
+    "sha256": "f4ff36756dc2f3483a662d291d335552802ed8b46dbadf3365d0170e976c7c95",
+    "reason": "Старый Lua-эффект отсутствует в 4.6.1. Обе кнопки используют тот же шейдер, что и трёхкадровые кнопки флота в ванильном fleet_view.gfx.",
+    "splices": [
+      {
+        "offset": 232,
+        "length": 3,
+        "sha256": "dc436b329f4da6c88b0b6ce79d829ac4fc33746b454604e2bcbad25a8e2985fe",
+        "text": "shader"
+      },
+      {
+        "offset": 1038,
+        "length": 3,
+        "sha256": "dc436b329f4da6c88b0b6ce79d829ac4fc33746b454604e2bcbad25a8e2985fe",
+        "text": "shader"
+      }
+    ]
+  }
+]

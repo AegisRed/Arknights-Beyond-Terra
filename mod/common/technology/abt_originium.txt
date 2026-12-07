@@ -1,0 +1,116 @@
+abt_tech_originium_theory = {
+	icon = tech_power_plant_2
+	area = physics
+	category = { particles }
+	tier = 1
+	cost = @tier1cost2
+	weight = @tier1weight2
+	potential = { abt_can_study_originium = yes }
+	modifier = { planet_jobs_energy_produces_mult = 0.05 }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_originium_processing = {
+	icon = tech_originiums_mining
+	area = engineering
+	category = { industry }
+	tier = 2
+	cost = @tier2cost1
+	weight = @tier2weight2
+	prerequisites = { abt_tech_originium_theory tech_space_construction }
+	potential = { abt_can_study_originium = yes }
+	modifier = { planet_jobs_alloys_produces_mult = 0.025 }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_originium_containment = {
+	icon = tech_frontier_health
+	area = society
+	category = { biology }
+	tier = 2
+	cost = @tier2cost2
+	weight = @tier2weight2
+	prerequisites = { abt_tech_originium_processing tech_genome_mapping }
+	potential = {
+		has_country_flag = abt_originium_characterized
+		is_regular_empire = yes
+		is_individual_machine = no
+	}
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_adaptive_materials = {
+	icon = tech_ship_armor_3
+	area = engineering
+	category = { materials }
+	tier = 3
+	cost = @tier3cost1
+	weight = @tier3weight1
+	prerequisites = { abt_tech_originium_processing tech_originiums_mining tech_ship_armor_3 }
+	potential = { abt_can_study_originium = yes }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_hybrid_refining = {
+	icon = tech_mineral_purification_1
+	area = engineering
+	category = { industry }
+	tier = 3
+	cost = @tier3cost2
+	weight = @tier3weight2
+	prerequisites = { abt_tech_adaptive_materials tech_volatile_motes tech_exotic_gases }
+	potential = { abt_can_study_originium = yes }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_orbital_logistics = {
+	icon = tech_starbase_3
+	area = engineering
+	category = { voidcraft }
+	tier = 3
+	cost = @tier3cost2
+	weight = @tier3weight2
+	prerequisites = { abt_tech_originium_processing tech_originiums_mining tech_starbase_3 }
+	potential = { abt_can_study_originium = yes }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_field_resonance = {
+	icon = tech_assault_armies
+	area = physics
+	category = { particles }
+	tier = 2
+	cost = @tier2cost2
+	weight = @tier2weight2
+	prerequisites = { abt_tech_originium_processing tech_originiums_mining tech_assault_armies }
+	potential = {
+		abt_can_study_originium = yes
+		is_regular_empire = yes
+		is_individual_machine = no
+	}
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_impulse_artillery = {
+	icon = tech_mass_drivers_3
+	area = engineering
+	category = { materials }
+	tier = 3
+	cost = @tier3cost2
+	weight = @tier3weight2
+	prerequisites = { abt_tech_originium_processing tech_originiums_mining tech_mass_drivers_3 }
+	potential = { abt_can_study_originium = yes country_uses_bio_ships = no }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_mobile_logistics = {
+	icon = tech_mineral_purification_1
+	area = society
+	category = { statecraft }
+	tier = 3
+	cost = @tier3cost1
+	weight = @tier3weight2
+	prerequisites = { abt_tech_originium_processing tech_originiums_mining tech_planetary_government }
+	potential = { abt_can_study_originium = yes }
+	ai_weight = { weight = 1 }
+}

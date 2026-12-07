@@ -1,0 +1,55 @@
+{
+  "game_version": "4.6.1",
+  "runtime_no_dlc": "UNVERIFIED",
+  "conditions": [
+    {
+      "content": "ARK_country_3",
+      "references": [
+        "origin_evolutionary_predators",
+        "biogenesis_02"
+      ],
+      "dlc": [
+        "BioGenesis"
+      ],
+      "evidence": "installed vanilla playable and selectable conditions; prior B log hid this preset"
+    },
+    {
+      "content": "ARK_country_3 city",
+      "references": [
+        "aquatic_01"
+      ],
+      "dlc": [
+        "Aquatics"
+      ],
+      "evidence": "installed vanilla graphical_culture selectable"
+    },
+    {
+      "content": "ARK_country_3 authority",
+      "references": [
+        "auth_hive_mind"
+      ],
+      "evidence": "vanilla authority and gestalt rules; individual gate combinations pending runtime"
+    },
+    {
+      "content": "civic_security_contractors",
+      "references": [
+        "extra mercenary enclave capacity"
+      ],
+      "dlc": [
+        "Overlord"
+      ],
+      "evidence": "Near Future host_has_dlc in swap_type"
+    },
+    {
+      "content": "FrostNova",
+      "references": [
+        "tech_colossus",
+        "ap_colossus"
+      ],
+      "dlc": [
+        "Apocalypse"
+      ],
+      "evidence": "installed vanilla perk gate"
+    }
+  ]
+}

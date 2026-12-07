@@ -1,0 +1,94 @@
+weapon_component_template = {
+	key = abt_yikun_pulse_small
+	component_set = abt_yikun_pulse
+	size = small
+	type = instant
+	icon = GFX_ship_part_laser_3
+	icon_frame = 1
+	projectile_gfx = uv_laser_s
+	tags = { weapon_type_energy }
+	ai_tags = { weapon_role_anti_shield }
+	potential = { from = { country_uses_bio_ships = no } }
+	prerequisites = { abt_tech_originium_circuit }
+	damage = { min = 15 max = 31 }
+	windup = { min = 2 max = 10 }
+	power = -20
+	total_fire_time = 35
+	range = 50
+	accuracy = 0.90
+	tracking = 0.55
+	shield_damage = 1.75
+	armor_damage = 0.50
+	resources = {
+		category = ship_components
+		cost = { alloys = 24 originiums = 1 }
+	}
+	ai_weight = {
+		weight = 8
+		modifier = { factor = 0 no_resource_for_component = { RESOURCE = originiums } }
+	}
+}
+
+weapon_component_template = {
+	key = abt_yikun_pulse_medium
+	component_set = abt_yikun_pulse
+	size = medium
+	type = instant
+	icon = GFX_ship_part_laser_3
+	icon_frame = 1
+	projectile_gfx = uv_laser_m
+	tags = { weapon_type_energy }
+	ai_tags = { weapon_role_anti_shield }
+	potential = { from = { country_uses_bio_ships = no } }
+	prerequisites = { abt_tech_originium_circuit }
+	damage = { min = 28 max = 64 }
+	windup = { min = 3 max = 12 }
+	power = -35
+	total_fire_time = 35
+	range = 85
+	accuracy = 0.90
+	tracking = 0.35
+	shield_damage = 1.75
+	armor_damage = 0.50
+	resources = {
+		category = ship_components
+		cost = { alloys = 47 originiums = 2 }
+	}
+	ai_weight = {
+		weight = 8
+		modifier = { factor = 0 no_resource_for_component = { RESOURCE = originiums } }
+	}
+}
+
+weapon_component_template = {
+	key = abt_precision_artillery
+	component_set = abt_precision_artillery
+	size = large
+	type = instant
+	icon = GFX_ship_part_mass_driver_4
+	icon_frame = 1
+	projectile_gfx = advanced_railgun_l
+	tags = { weapon_type_kinetic }
+	ai_tags = { weapon_role_anti_shield }
+	potential = { from = { country_uses_bio_ships = no } }
+	prerequisites = { abt_tech_precision_acceleration }
+	damage = { min = 105 max = 255 }
+	windup = { min = 5 max = 22 }
+	power = -86
+	total_fire_time = 42
+	range = 130
+	min_range = 45
+	accuracy = 0.75
+	tracking = 0.15
+	shield_damage = 1.90
+	armor_damage = 0.50
+	hull_damage = 1.10
+	resources = {
+		category = ship_components
+		cost = { alloys = 150 originiums = 6 }
+	}
+	ai_weight = {
+		weight = 8
+		modifier = { factor = 0 no_resource_for_component = { RESOURCE = originiums } }
+	}
+}

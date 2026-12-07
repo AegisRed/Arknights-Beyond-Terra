@@ -1,0 +1,48 @@
+abt_can_discover_originium = {
+	is_country_type = default
+	is_regular_empire = yes
+	is_individual_machine = no
+	is_nomadic = no
+	exists = capital_scope
+	NOR = {
+		has_originium_traits = yes
+		has_technology = tech_originiums_mining
+		has_country_flag = abt_originium_discovered
+	}
+}
+
+abt_can_study_originium = {
+	is_country_type = default
+	is_nomadic = no
+	OR = {
+		has_country_flag = abt_originium_characterized
+		AND = {
+			has_originium_traits = yes
+			has_technology = tech_originiums_mining
+		}
+	}
+}
+
+abt_can_process_originium = {
+	OR = {
+		has_originium_traits = yes
+		has_policy_flag = abt_originium_regulated
+		has_policy_flag = abt_originium_industrial
+	}
+}
+
+abt_originium_works_enabled = {
+	owner = {
+		is_regular_empire = yes
+		is_individual_machine = no
+		has_originium_traits = no
+		abt_can_process_originium = yes
+		has_technology = abt_tech_originium_processing
+		has_country_flag = abt_originium_characterized
+	}
+}
+
+abt_originium_exposure_source = {
+	has_active_building = abt_originium_works
+	abt_originium_works_enabled = yes
+}

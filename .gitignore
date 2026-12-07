@@ -1,0 +1,16 @@
+.abt-local/
+__pycache__/
+*.pyc
+reports/generated/
+manifests/local-inputs.json
+dist/
+.env
+.env.*
+*.bak
+*.bundle
+*.log
+*.sav
+*.sqlite*
+*.tmp
+.venv/
+.pytest_cache/

@@ -1,0 +1,79 @@
+{
+  "release": "0.3.1 Public Beta",
+  "reported_scope": {
+    "date": "2026-12-07",
+    "summary": "Владелец сообщил о согласии представителей Near Future и Crusade продолжить работу над проектом. Ранее подтверждено локальное объединение.",
+    "unverified": [
+      "explicit GitHub and Steam Workshop redistribution scope",
+      "authority over embedded Hypergryph or other third-party materials"
+    ]
+  },
+  "classes": [
+    {
+      "origin": "ABT",
+      "paths": [
+        "mod/common/**/abt_*.txt",
+        "mod/events/abt_*.txt",
+        "mod/localisation/**/abt_originium_*.yml",
+        "mod/localisation/**/abt_crusade_*.yml",
+        "tools/",
+        "scripts/",
+        "tests/"
+      ],
+      "public_source": "approved_by_project_owner"
+    },
+    {
+      "origin": "Near Future 2026.11.25",
+      "paths": [
+        "pinned local inputs",
+        "mod/localisation/**/abt_near_future_*.yml",
+        "mod/localisation/**/replace/*.yml"
+      ],
+      "public_source": "local_only",
+      "workshop": "pending documented redistribution scope"
+    },
+    {
+      "origin": "Crusade 3.8.4",
+      "paths": [
+        "pinned donor reference"
+      ],
+      "public_source": "mechanics reimplemented in ABT",
+      "workshop": "no donor files copied"
+    },
+    {
+      "origin": "SorboRail 0.3",
+      "paths": [
+        "pinned comparison input"
+      ],
+      "public_source": "excluded",
+      "workshop": "excluded"
+    },
+    {
+      "origin": "Hypergryph and other original authors",
+      "paths": [
+        "embedded Near Future graphics, models, portraits, sound, music and other assets"
+      ],
+      "public_source": "excluded",
+      "workshop": "pending rights-holder scope"
+    },
+    {
+      "origin": "ABT cover",
+      "paths": [
+        "docs/workshop/thumbnail.png"
+      ],
+      "method": "original ImageGen illustration without reference assets",
+      "public_source": "included"
+    },
+    {
+      "origin": "Paradox Interactive",
+      "paths": [
+        "installed game and DLC"
+      ],
+      "public_source": "excluded",
+      "workshop": "excluded"
+    }
+  ],
+  "file_inventory": "python tools/workshop.py --inventory .abt-local/workshop-inventory.json",
+  "code_license": "OPEN",
+  "workshop_status": "BLOCKED"
+}

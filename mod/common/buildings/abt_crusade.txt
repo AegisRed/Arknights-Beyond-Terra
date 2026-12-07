@@ -1,0 +1,36 @@
+abt_certification_office = {
+	icon = building_precinct_house
+	category = government
+	building_sets = { government urban }
+	base_buildtime = @b1_time
+	base_cap_amount = 1
+	prerequisites = { abt_tech_joint_certification }
+	potential = { owner = { has_originium_traits = yes is_regular_empire = yes } }
+	allow = { has_upgraded_capital = yes }
+	upgrades = { abt_rutland_tribunal }
+	planet_modifier = { job_enforcer_add = 100 job_bureaucrat_add = 100 }
+	resources = {
+		category = planet_buildings
+		cost = { minerals = 350 originiums = 5 }
+		upkeep = { energy = 3 }
+	}
+}
+
+abt_rutland_tribunal = {
+	icon = building_hall_judgment
+	category = government
+	building_sets = { government urban }
+	base_buildtime = @b2_time
+	base_cap_amount = 1
+	can_build = no
+	prerequisites = { abt_tech_rutland_jurisprudence }
+	potential = { owner = { has_originium_traits = yes is_regular_empire = yes } }
+	allow = { has_major_upgraded_capital = yes }
+	planet_modifier = { job_enforcer_add = 200 job_bureaucrat_add = 200 planet_stability_add = 2 }
+	resources = {
+		category = planet_buildings
+		cost = { minerals = 550 originiums = 10 }
+		upkeep = { energy = 5 }
+		produces = { unity = 2 }
+	}
+}

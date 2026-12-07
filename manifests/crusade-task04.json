@@ -1,0 +1,215 @@
+{
+  "source": "Crusade 3.8.4",
+  "review": [
+    {
+      "category": "variables",
+      "id": "common/anomalies/00_anomaly_categories_terra_fco.txt::@distar_weight",
+      "file": "common/anomalies/00_anomaly_categories_terra_fco.txt",
+      "status": "DEFERRED",
+      "reason": "Локальная константа отложенных аномалий, указов или альтернативного терранского старта.",
+      "targets": []
+    },
+    {
+      "category": "variables",
+      "id": "common/edicts/00_terra_edicts.txt::@EdictSpecialCost",
+      "file": "common/edicts/00_terra_edicts.txt",
+      "status": "DEFERRED",
+      "reason": "Локальная константа отложенных аномалий, указов или альтернативного терранского старта.",
+      "targets": []
+    },
+    {
+      "category": "variables",
+      "id": "common/edicts/00_terra_edicts.txt::@EdictPerpetual",
+      "file": "common/edicts/00_terra_edicts.txt",
+      "status": "DEFERRED",
+      "reason": "Локальная константа отложенных аномалий, указов или альтернативного терранского старта.",
+      "targets": []
+    },
+    {
+      "category": "edicts",
+      "id": "terra_shadow_forces",
+      "file": "common/edicts/00_terra_edicts.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "edicts",
+      "id": "terra_extremist_enthusiasm",
+      "file": "common/edicts/00_terra_edicts.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_leader_traits_kaltsit",
+      "file": "common/scripted_effects/terra_leader.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_leader_traits_doctor",
+      "file": "common/scripted_effects/terra_leader.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_remove_ruler_trait",
+      "file": "common/scripted_effects/terra_leader.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_create_leader_effects_one",
+      "file": "common/scripted_effects/terra_leader.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_create_leader_effects_two",
+      "file": "common/scripted_effects/terra_leader.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_create_leader_effects_three",
+      "file": "common/scripted_effects/terra_leader.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "generate_terra_deposits",
+      "file": "common/scripted_effects/terra_start_of_game_effects.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_start_districts",
+      "file": "common/scripted_effects/terra_start_of_game_effects.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_start_buildings",
+      "file": "common/scripted_effects/terra_start_of_game_effects.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_start_technologies",
+      "file": "common/scripted_effects/terra_start_of_game_effects.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_clear_country_flag_effects",
+      "file": "common/scripted_effects/terra_start_of_game_effects.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "scripted_effects",
+      "id": "terra_set_country_flag_effects",
+      "file": "common/scripted_effects/terra_start_of_game_effects.txt",
+      "status": "DEFERRED",
+      "reason": "Служебное определение отдельного старта, лидеров или указов Crusade. Действующие сценарии используют собственные эффекты.",
+      "targets": []
+    },
+    {
+      "category": "variables",
+      "id": "common/solar_system_initializers/terra_initializers.txt::@distance",
+      "file": "common/solar_system_initializers/terra_initializers.txt",
+      "status": "DEFERRED",
+      "reason": "Локальная константа отложенных аномалий, указов или альтернативного терранского старта.",
+      "targets": []
+    },
+    {
+      "category": "variables",
+      "id": "common/solar_system_initializers/terra_initializers.txt::@planet_max_size",
+      "file": "common/solar_system_initializers/terra_initializers.txt",
+      "status": "DEFERRED",
+      "reason": "Локальная константа отложенных аномалий, указов или альтернативного терранского старта.",
+      "targets": []
+    },
+    {
+      "category": "variables",
+      "id": "common/solar_system_initializers/terra_initializers.txt::@moon_min_size",
+      "file": "common/solar_system_initializers/terra_initializers.txt",
+      "status": "DEFERRED",
+      "reason": "Локальная константа отложенных аномалий, указов или альтернативного терранского старта.",
+      "targets": []
+    },
+    {
+      "category": "variables",
+      "id": "common/solar_system_initializers/terra_initializers.txt::@moon_max_size",
+      "file": "common/solar_system_initializers/terra_initializers.txt",
+      "status": "DEFERRED",
+      "reason": "Локальная константа отложенных аномалий, указов или альтернативного терранского старта.",
+      "targets": []
+    },
+    {
+      "category": "static_modifiers",
+      "id": "terra_originium_catastrophe",
+      "file": "common/static_modifiers/00_terra_static_modifiers.txt",
+      "status": "DEFERRED",
+      "reason": "Постоянный модификатор другой модели Катастроф. Near Future использует собственные последствия.",
+      "targets": []
+    },
+    {
+      "category": "static_modifiers",
+      "id": "terra_terrible_catastrophe",
+      "file": "common/static_modifiers/00_terra_static_modifiers.txt",
+      "status": "DEFERRED",
+      "reason": "Тяжёлая стадия отдельной донорской модели Катастроф.",
+      "targets": []
+    },
+    {
+      "category": "static_modifiers",
+      "id": "originium_deficit",
+      "file": "common/static_modifiers/00_terra_static_modifiers_deficit.txt",
+      "status": "EQUIVALENT",
+      "reason": "Ресурс originiums использует свой deficit_modifier в Near Future.",
+      "targets": [
+        "originiums_deficit"
+      ]
+    },
+    {
+      "category": "events",
+      "id": "terra_fixed.3",
+      "file": "events/terra_fixed_events.txt",
+      "status": "DEFERRED",
+      "reason": "Первый Катаклизм связан с альтернативным стартом Crusade и его модификаторами.",
+      "targets": []
+    },
+    {
+      "category": "events",
+      "id": "terra_fixed.33",
+      "file": "events/terra_fixed_events.txt",
+      "status": "DEFERRED",
+      "reason": "Вызов отключён в донорском on_actions. Удовлетворённость заражённых относится к отдельной системе Crusade.",
+      "targets": []
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "resource_map": {
+    "originium": {
+      "target": "originiums",
+      "reason": "Канонический стратегический ресурс Near Future, без нового ресурса."
+    },
+    "originiumunit": {
+      "target": null,
+      "reason": "Отдельный переработанный ресурс и его производственные цепочки остаются отложенными."
+    },
+    "tech_originium_mineral_mining": {
+      "target": "tech_originiums_mining",
+      "reason": "Существующий шлюз к добыче и видимости ресурса."
+    },
+    "trait_oripathy_potential": {
+      "target": null,
+      "reason": "Нетерранский очаг учитывается модификатором планеты и не присваивает черту видам."
+    },
+    "leader_trait_oripathy_infected": {
+      "target": "leader_trait_oripathy",
+      "reason": "Аналог в Near Future. ABT не накладывает черту, поскольку её условия привязаны к латентной орипатии."
+    }
+  },
+  "features": [
+    {
+      "name": "Галактический первый контакт",
+      "priority": "P0",
+      "donor": [
+        "events:terra_fixed.20",
+        "anomalies:terra_first_orginium_one_category",
+        "anomalies:terra_first_orginium_two_category",
+        "special_projects:TERRA_ORIGINIUM_ONE_PROJECT",
+        "events:terra_contact_regular_nongestalt.2"
+      ],
+      "implemented": [
+        "abt_originium.1",
+        "abt_originium.2",
+        "abt_originium.3",
+        "abt_originium.8",
+        "abt_originium_assay"
+      ],
+      "method": "Обследование, спецпроект, выбор по результатам анализа. ИИ завершает анализ отложенным событием. Состояние хранится в стране."
+    },
+    {
+      "name": "Энергетика и промышленное освоение",
+      "priority": "P0",
+      "donor": [
+        "technology:tech_basic_orienergy_theory",
+        "technology:tech_spell_engineering",
+        "technology:tech_technical_materials_science",
+        "technology:tech_secondary_ore_reconcentration_process",
+        "technology:tech_originium_mineral_mining"
+      ],
+      "implemented": [
+        "abt_tech_originium_theory",
+        "abt_tech_originium_processing",
+        "abt_originium.4",
+        "abt_originium_works"
+      ],
+      "method": "После платного исследования выдается штатный шлюз видимости ресурса. Платный завод заменяет создание бесплатного района."
+    },
+    {
+      "name": "Планетарная орипатия",
+      "priority": "P0",
+      "donor": [
+        "technology:tech_active_originium_inerting_position",
+        "events:terra_contact_regular_nongestalt.101",
+        "events:terra_fixed.31",
+        "policies:countermeasures_for_infected_persons"
+      ],
+      "implemented": [
+        "abt_tech_originium_containment",
+        "abt_originium_exposure",
+        "abt_originium_exposure_severe",
+        "abt_originium_quarantine",
+        "abt_decision_exposure_response",
+        "abt_update_exposure",
+        "abt_refresh_exposure",
+        "abt_originium.6",
+        "abt_originium.7"
+      ],
+      "method": "Ограниченное состояние планеты пересчитывается ежегодно, меняется от работы завода, курса, лечения и карантина. Нативная орипатия Near Future сохранена."
+    },
+    {
+      "name": "Адаптивные корабельные материалы",
+      "priority": "P1",
+      "donor": [
+        "technology:tech_alien_adaptive_material_development"
+      ],
+      "implemented": [
+        "abt_tech_adaptive_materials",
+        "abt_adaptive_lattice"
+      ],
+      "method": "Два эффекта донорской технологии переработаны в платный вспомогательный компонент с более слабыми эффектами."
+    },
+    {
+      "name": "Орбитальная переработка",
+      "priority": "P1",
+      "donor": [
+        "starbase_modules:integrated_refining_module"
+      ],
+      "implemented": [
+        "abt_tech_hybrid_refining",
+        "abt_orbital_refinery"
+      ],
+      "method": "Один завод на страну, платное преобразование энергии и минералов в оригиниум и два ванильных ресурса."
+    },
+    {
+      "name": "Орбитальный лифт",
+      "priority": "P1",
+      "donor": [
+        "technology:tech_terra_sb_track_the_elevator",
+        "starbase_buildings:tack_the_elevator"
+      ],
+      "implemented": [
+        "abt_tech_orbital_logistics",
+        "abt_orbital_elevator"
+      ],
+      "method": "Одно сооружение на страну, требуется своя колония в системе и оригиниум на строительство."
+    },
+    {
+      "name": "Наземные подразделения Arts",
+      "priority": "P1",
+      "donor": [
+        "technology:tech_high_power_spell_research",
+        "armies:terra_weave_warlock_region"
+      ],
+      "implemented": [
+        "abt_tech_field_resonance",
+        "abt_resonance_corps"
+      ],
+      "method": "Переосмыслена лёгкая штурмовая часть. Дороже обычной пехоты и менее защищена, эффективнее против морали с уменьшенным сопутствующим ущербом."
+    },
+    {
+      "name": "Дальнобойная импульсная артиллерия",
+      "priority": "P1",
+      "donor": [
+        "technology:tech_beam_conduction",
+        "component_templates:LANCER1"
+      ],
+      "implemented": [
+        "abt_tech_impulse_artillery",
+        "abt_impulse_artillery"
+      ],
+      "method": "Большой слот, дальность и усиленный урон по щитам при низкой частоте стрельбы и слабом уроне по броне. Использует ванильный снаряд и общий оригиниум в стоимости."
+    },
+    {
+      "name": "Мобильная инфраструктура колоний",
+      "priority": "P1",
+      "donor": [
+        "technology:tech_moving_citystate_configuration",
+        "technology:tech_modular_urban_construction"
+      ],
+      "implemented": [
+        "abt_tech_mobile_logistics",
+        "abt_mobile_logistics_hub"
+      ],
+      "method": "Мобильные мастерские ускоряют строительство на существующей колонии; смена положения планеты не моделируется."
+    },
+    {
+      "name": "Курс использования оригиниума",
+      "priority": "P0",
+      "donor": [],
+      "implemented": [
+        "abt_originium.5",
+        "abt_originium_policy"
+      ],
+      "method": "Самостоятельная политика ABT. Четыре курса меняют выпуск, исследования, стабильность и риск промышленной орипатии."
+    },
+    {
+      "name": "Компактные жилые кварталы",
+      "priority": "P0",
+      "donor": [
+        "technology:tech_expanded_residential_block"
+      ],
+      "implemented": [
+        "abt_tech_compact_habitation"
+      ],
+      "method": "Сохранены два эффекта жилищной ветки. После мобильной логистики: +1 район и −5% потребления жилья вместо +3 и −20% для экономики 4.6.1."
+    },
+    {
+      "name": "Автоматизированные промышленные кварталы",
+      "priority": "P0",
+      "donor": [
+        "technology:tech_automation_industrial_block"
+      ],
+      "implemented": [
+        "abt_tech_industrial_blocks"
+      ],
+      "method": "Сохранены отраслевой лимит и производительность рабочих, +1 район и +5%. Для районов используется действующий модификатор district_mining_max_add."
+    },
+    {
+      "name": "Энергоэффективные аграрные кварталы",
+      "priority": "P0",
+      "donor": [
+        "technology:tech_energy_saving_agricultural_block"
+      ],
+      "implemented": [
+        "abt_tech_agricultural_blocks"
+      ],
+      "method": "Аграрный район и выпуск пищи. +1 район и +10% выпуска вместо +2 и +50%, с действующим district_farming_max_add."
+    },
+    {
+      "name": "Общегородские центры досуга",
+      "priority": "P0",
+      "donor": [
+        "technology:tech_centralized_entertainment_block"
+      ],
+      "implemented": [
+        "abt_tech_civic_centers"
+      ],
+      "method": "Умеренное снижение потребления благ и рост счастья, по 5% вместо 20%. Ограничено обычными империями с терранскими чертами."
+    },
+    {
+      "name": "Универсальный контур и излучатели Икунь",
+      "priority": "P0",
+      "donor": [
+        "technology:tech_universal_originium_loop",
+        "component_templates:yikun_bajiu_1",
+        "component_templates:yikun_bajiu_2"
+      ],
+      "implemented": [
+        "abt_tech_originium_circuit",
+        "abt_yikun_pulse",
+        "abt_yikun_pulse_small",
+        "abt_yikun_pulse_medium"
+      ],
+      "method": "Восстановлены малый и средний точные энергетические компоненты против щитов. Меньше сопровождение, урон и избыточная дальность; штатные эффект и иконка, единый ресурс стоимости."
+    },
+    {
+      "name": "Дальнобойное импульсное орудие",
+      "priority": "P0",
+      "donor": [
+        "component_templates:LANCER2",
+        "component_templates:LANCER3"
+      ],
+      "implemented": [
+        "abt_tech_precision_acceleration",
+        "abt_precision_artillery"
+      ],
+      "method": "MERGED. Одна ступень действующего орудия ABT с большей дальностью и сопровождением. Сверхединичное пробитие щитов и отдельная валюта не перенесены."
+    },
+    {
+      "name": "Латеранское право",
+      "priority": "P0",
+      "donor": [
+        "technology:tech_joint_certification_motion",
+        "technology:tech_rutland_system_of_legal_rights",
+        "buildings:building_terra_tribunal",
+        "buildings:building_terra_adjudication_division",
+        "pop_jobs:the_highest_arbiter",
+        "pop_jobs:the_arbiter",
+        "pop_jobs:the_practitioners"
+      ],
+      "implemented": [
+        "abt_tech_joint_certification",
+        "abt_tech_rutland_jurisprudence",
+        "abt_certification_office",
+        "abt_rutland_tribunal"
+      ],
+      "method": "Два исследования и улучшение платного бюро для терранских органиков. Должности сведены к стандартным исполнителям и бюрократам 4.6 с масштабом групп 100. Добавлены содержание и стоимость, бесплатное влияние исключено; трибунал сохраняет единство и стабильность."
+    },
+    {
+      "name": "Очистка вещества туманности",
+      "priority": "P0",
+      "donor": [
+        "starbase_buildings:dust_filter"
+      ],
+      "implemented": [
+        "abt_nebular_originium_filter"
+      ],
+      "method": "Переработка даёт 1 оригиниум и 10 минералов при том же содержании 10 энергии. Доступна через существующую технологию гибридной переработки, в туманности."
+    },
+    {
+      "name": "Оригиниумная сигнальная башня",
+      "priority": "P0",
+      "donor": [
+        "starbase_buildings:signal_tower"
+      ],
+      "implemented": [
+        "abt_originium_signal_tower"
+      ],
+      "method": "Сохранены единство, системные блага и расход оригиниума. Доступ через универсальный контур; нужна собственная колония, блага приведены к масштабу поп-групп 4.6."
+    }
+  ],
+  "source_fixes": [
+    {
+      "source": "near_future",
+      "file": "events/ARK_check.txt",
+      "id": "ark_check.2",
+      "mode": "all",
+      "change": "Локализация окна, портрета и имени Доктора; английские и русские ключи событий .1–.3."
+    },
+    {
+      "source": "near_future",
+      "file": "events/ARK_check.txt",
+      "id": "ark_check.2",
+      "mode": "authorized_bundle",
+      "change": "Локальный ruler scope и единая подсказка выбора Доктора."
+    },
+    {
+      "source": "near_future",
+      "file": "common/buildings/ark_buildings.txt",
+      "id": "building_originiums_growing_plant_1..4",
+      "mode": "authorized_bundle",
+      "change": "Переходы между ступенями growing ведут на growing, сохраняя условия залежей Тави-II."
+    },
+    {
+      "source": "near_future",
+      "file": "interface/ARK_bombardment.gfx",
+      "id": "GFX_fleet_order_button_ground_support_originium_bombs*",
+      "mode": "unified",
+      "change": "Заменён отсутствующий Lua-эффект на buttonstate.shader из Stellaris 4.6.1. Анимация и ресурсы обеих кнопок сохранены."
+    },
+    {
+      "source": "beyond_terra",
+      "file": "common/buildings/abt_crusade.txt",
+      "id": "abt_certification_office, abt_rutland_tribunal",
+      "mode": "unified",
+      "change": "Обе ступени привязаны к наборам government и urban по образцу действующих ванильных зданий. Стоимость, рабочие места и условия доступны на тех же технологиях."
+    }
+  ],
+  "unified": {
+    "release": "0.3.1 Public Beta",
+    "reported_permission_date": "2026-12-07",
+    "permission_evidence": "Пользователь подтвердил согласие разработчиков исходных модов в Discord на локальное объединение. Содержание переписки и независимые права на сторонние ресурсы не проверялись.",
+    "package_policy": {
+      "near_future": "Поставляется подтверждённая локальная версия с адресными патчами. Стороннее авторство указано в README; границы прав на встроенную графику проверяются отдельно перед любым распространением.",
+      "crusade": "Механики реализованы собственными скриптами и текстами. Файлы Workshop не копируются.",
+      "russian": "Материалы SorboRail исключены. Собственный текстовый перевод по английскому и китайскому оригиналам Near Future.",
+      "public_distribution": "unified_package_pending_rights_and_runtime"
+    },
+    "source_patch_manifest": "manifests/unified-patches.json",
+    "crusade_object_registry": "reports/generated/unified/crusade-disposition.json",
+    "pins": "manifests/TASK01_INPUTS.json",
+    "distribution_manifest": "manifests/distribution.json",
+    "crusade_task04_review": "manifests/crusade-task04.json"
+  }
+}

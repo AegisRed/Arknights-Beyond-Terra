@@ -1,0 +1,11 @@
+component_set = {
+	key = abt_yikun_pulse
+	icon = GFX_ship_part_laser_3
+	icon_frame = 1
+}
+
+component_set = {
+	key = abt_precision_artillery
+	icon = GFX_ship_part_mass_driver_4
+	icon_frame = 1
+}

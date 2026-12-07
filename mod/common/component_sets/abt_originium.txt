@@ -1,0 +1,11 @@
+component_set = {
+	key = abt_adaptive_lattice
+	icon = GFX_ship_part_auto_repair
+	icon_frame = 1
+}
+
+component_set = {
+	key = abt_impulse_artillery
+	icon = GFX_ship_part_mass_driver_3
+	icon_frame = 1
+}

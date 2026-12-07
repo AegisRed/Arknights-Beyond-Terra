@@ -1,0 +1,76 @@
+abt_orbital_refinery = {
+	icon = GFX_spaceport_module_hydroponic_farms
+	category = sm_economy_cat
+	construction_days = 360
+	empire_limit = 1
+	potential = {
+		is_normal_starbase = yes
+		exists = owner
+		owner = { has_technology = abt_tech_hybrid_refining }
+	}
+	possible = { owner = { abt_can_process_originium = yes } }
+	resources = {
+		category = starbase_buildings
+		cost = { alloys = 150 }
+		upkeep = { energy = 12 minerals = 8 }
+		produces = { originiums = 2 volatile_motes = 1 exotic_gases = 1 }
+	}
+	show_in_tech = abt_tech_hybrid_refining
+	ai_weight = {
+		weight = 10
+		modifier = {
+			factor = 0
+			owner = {
+				NOT = {
+					AND = {
+						has_monthly_income = { resource = energy value >= 30 }
+						has_monthly_income = { resource = minerals value >= 20 }
+					}
+				}
+			}
+		}
+	}
+}
+
+abt_orbital_elevator = {
+	icon = GFX_spaceport_module_corvette_assembly_yard
+	category = sm_utility_cat
+	construction_days = 360
+	empire_limit = 1
+	potential = {
+		is_normal_starbase = yes
+		exists = owner
+		owner = { has_technology = abt_tech_orbital_logistics }
+	}
+	possible = {
+		custom_tooltip = {
+			fail_text = requires_colonized_planet
+			solar_system = { any_system_planet_colony = { is_owned_by = from } }
+		}
+	}
+	resources = {
+		category = starbase_buildings
+		cost = { alloys = 160 originiums = 8 }
+		upkeep = { energy = 4 }
+	}
+	station_modifier = {
+		starbase_upgrade_speed_mult = 0.15
+		starbase_module_build_speed_mult = 0.20
+		starbase_building_build_speed_mult = 0.20
+	}
+	show_in_tech = abt_tech_orbital_logistics
+	ai_weight = {
+		weight = 10
+		modifier = {
+			factor = 0
+			owner = {
+				NOT = {
+					AND = {
+						has_monthly_income = { resource = energy value >= 12 }
+						has_resource = { type = originiums amount >= 12 }
+					}
+				}
+			}
+		}
+	}
+}

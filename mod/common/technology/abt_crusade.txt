@@ -1,0 +1,99 @@
+abt_tech_compact_habitation = {
+	icon = tech_planetary_government
+	area = society
+	category = { statecraft }
+	tier = 3
+	cost = @tier3cost1
+	weight = @tier3weight2
+	prerequisites = { abt_tech_mobile_logistics }
+	potential = { abt_can_study_originium = yes has_originium_traits = yes }
+	modifier = { planet_max_districts_add = 1 pop_housing_usage_mult = -0.05 }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_industrial_blocks = {
+	icon = tech_mineral_purification_1
+	area = society
+	category = { statecraft }
+	tier = 3
+	cost = @tier3cost1
+	weight = @tier3weight2
+	prerequisites = { abt_tech_mobile_logistics }
+	potential = { abt_can_study_originium = yes has_originium_traits = yes }
+	modifier = { district_mining_max_add = 1 planet_jobs_worker_produces_mult = 0.05 }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_agricultural_blocks = {
+	icon = tech_eco_simulation
+	area = society
+	category = { statecraft }
+	tier = 3
+	cost = @tier3cost1
+	weight = @tier3weight2
+	prerequisites = { abt_tech_mobile_logistics tech_eco_simulation }
+	potential = { abt_can_study_originium = yes has_originium_traits = yes }
+	modifier = { district_farming_max_add = 1 planet_jobs_food_produces_mult = 0.10 }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_civic_centers = {
+	icon = tech_hyper_entertainment_forum
+	area = society
+	category = { statecraft }
+	tier = 3
+	cost = @tier3cost1
+	weight = @tier3weight2
+	prerequisites = { abt_tech_mobile_logistics }
+	potential = { abt_can_study_originium = yes has_originium_traits = yes is_regular_empire = yes }
+	modifier = { pop_happiness = 0.05 pop_amenities_usage_mult = -0.05 }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_originium_circuit = {
+	icon = tech_lasers_3
+	area = engineering
+	category = { industry }
+	tier = 3
+	cost = @tier3cost2
+	weight = @tier3weight2
+	prerequisites = { abt_tech_originium_processing tech_originiums_mining tech_lasers_3 }
+	potential = { abt_can_study_originium = yes country_uses_bio_ships = no }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_precision_acceleration = {
+	icon = tech_mass_drivers_4
+	area = engineering
+	category = { materials }
+	tier = 4
+	cost = @tier4cost2
+	weight = @tier4weight2
+	prerequisites = { abt_tech_impulse_artillery tech_mass_drivers_4 }
+	potential = { abt_can_study_originium = yes country_uses_bio_ships = no }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_joint_certification = {
+	icon = tech_colonial_centralization
+	area = society
+	category = { statecraft }
+	tier = 2
+	cost = @tier2cost3
+	weight = @tier2weight3
+	prerequisites = { tech_colonial_centralization tech_originiums_mining }
+	potential = { has_originium_traits = yes is_regular_empire = yes }
+	ai_weight = { weight = 1 }
+}
+
+abt_tech_rutland_jurisprudence = {
+	icon = tech_living_state
+	area = society
+	category = { statecraft }
+	tier = 3
+	cost = @tier3cost3
+	weight = @tier3weight3
+	prerequisites = { abt_tech_joint_certification tech_living_state }
+	potential = { has_originium_traits = yes is_regular_empire = yes }
+	ai_weight = { weight = 1 }
+}

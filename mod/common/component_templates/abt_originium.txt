@@ -1,0 +1,60 @@
+utility_component_template = {
+	key = abt_adaptive_lattice
+	component_set = abt_adaptive_lattice
+	size = aux
+	icon = GFX_ship_part_auto_repair
+	icon_frame = 1
+	power = -15
+	prerequisites = { abt_tech_adaptive_materials }
+	resources = {
+		category = ship_components
+		cost = { alloys = 18 originiums = 2 }
+	}
+	modifier = { ship_armor_regen_add_perc = 0.03 }
+	ship_modifier = { ship_accuracy_add = 2 }
+	ai_weight = {
+		weight = 8
+		inline_script = "ai/armor_preference_weight"
+		modifier = {
+			factor = 0
+			no_resource_for_component = { RESOURCE = originiums }
+		}
+	}
+}
+
+weapon_component_template = {
+	key = abt_impulse_artillery
+	component_set = abt_impulse_artillery
+	size = large
+	type = instant
+	icon = GFX_ship_part_mass_driver_3
+	icon_frame = 1
+	projectile_gfx = railgun_l
+	tags = { weapon_type_kinetic }
+	ai_tags = { weapon_role_anti_shield }
+	upgrades_to = abt_precision_artillery
+	potential = { from = { country_uses_bio_ships = no } }
+	prerequisites = { abt_tech_impulse_artillery }
+	damage = { min = 85 max = 215 }
+	windup = { min = 5 max = 20 }
+	power = -68
+	total_fire_time = 40
+	range = 115
+	min_range = 45
+	accuracy = 0.70
+	tracking = 0
+	shield_damage = 2.0
+	armor_damage = 0.35
+	hull_damage = 1.0
+	resources = {
+		category = ship_components
+		cost = { alloys = 115 originiums = 4 }
+	}
+	ai_weight = {
+		weight = 8
+		modifier = {
+			factor = 0
+			no_resource_for_component = { RESOURCE = originiums }
+		}
+	}
+}

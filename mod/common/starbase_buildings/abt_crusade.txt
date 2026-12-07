@@ -1,0 +1,73 @@
+abt_nebular_originium_filter = {
+	icon = GFX_spaceport_nebula_refinery
+	category = sm_economy_cat
+	construction_days = 360
+	potential = {
+		is_normal_starbase = yes
+		exists = owner
+		owner = { has_technology = abt_tech_hybrid_refining }
+	}
+	possible = {
+		has_starbase_size >= starbase_starport
+		custom_tooltip = {
+			fail_text = requires_nebula
+			star = { is_inside_nebula = yes }
+		}
+		owner = { abt_can_process_originium = yes }
+	}
+	resources = {
+		category = starbase_buildings
+		cost = { alloys = 200 }
+		upkeep = { energy = 10 }
+		produces = { minerals = 10 originiums = 1 }
+	}
+	show_in_tech = abt_tech_hybrid_refining
+	ai_weight = {
+		weight = 10
+		modifier = {
+			factor = 0
+			owner = { NOT = { has_monthly_income = { resource = energy value >= 30 } } }
+		}
+	}
+}
+
+abt_originium_signal_tower = {
+	icon = GFX_starbase_deep_space_black_site
+	category = sm_colony_cat
+	construction_days = 360
+	potential = {
+		is_normal_starbase = yes
+		exists = owner
+		owner = { has_technology = abt_tech_originium_circuit is_regular_empire = yes }
+	}
+	possible = {
+		has_starbase_size >= starbase_starport
+		custom_tooltip = {
+			fail_text = requires_colonized_planet
+			solar_system = { any_system_planet_colony = { is_owned_by = from } }
+		}
+		owner = { abt_can_process_originium = yes }
+	}
+	resources = {
+		category = starbase_buildings
+		cost = { alloys = 100 }
+		upkeep = { energy = 10 originiums = 1 }
+		produces = { unity = 3 }
+	}
+	system_modifier = { planet_amenities_add = 500 }
+	show_in_tech = abt_tech_originium_circuit
+	ai_weight = {
+		weight = 10
+		modifier = {
+			factor = 0
+			owner = {
+				NOT = {
+					AND = {
+						has_monthly_income = { resource = energy value >= 30 }
+						has_monthly_income = { resource = originiums value >= 3 }
+					}
+				}
+			}
+		}
+	}
+}

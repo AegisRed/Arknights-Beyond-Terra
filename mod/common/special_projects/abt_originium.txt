@@ -1,0 +1,20 @@
+special_project = {
+	key = abt_originium_assay
+	cost = 400
+	tech_department = physics_technology
+	timelimit = -1
+	location = no
+	event_scope = country_event
+	icon = "gfx/interface/icons/situation_log/situation_log_quest.dds"
+	picture = GFX_evt_analyzing_artifacts
+	on_success = { owner = { country_event = { id = abt_originium.3 } } }
+	on_fail = {
+		owner = {
+			if = {
+				limit = { has_country_flag = abt_originium_pending }
+				remove_country_flag = abt_originium_pending
+				set_country_flag = abt_originium_declined
+			}
+		}
+	}
+}

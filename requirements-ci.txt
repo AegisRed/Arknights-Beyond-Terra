@@ -1,0 +1,1 @@
+# Static checks and the synthetic build use the Python standard library.
